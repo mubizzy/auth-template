@@ -1,0 +1,52 @@
+# Node modules
+node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Build outputs
+dist/
+build/
+.vite/
+.cache/
+
+# Coverage
+coverage/
+coverage/**
+
+# Environment files (do NOT commit secrets)
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor directories and files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Misc
+*.tmp
+tmp/
+temp/
+__pycache__/
+
+# Optional: tracking lockfiles is often desired - uncomment if you prefer ignoring them
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
